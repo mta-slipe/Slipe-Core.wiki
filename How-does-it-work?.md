@@ -2,7 +2,7 @@
 
 Slipe does not actually run C# on MTA. What it does instead is it compiles the C# code you write to Lua code. It does this using an [open source C# to Lua compiler](https://github.com/yanghuan/CSharp.lua).  
 
-This means that any C# code you write will need to be able to be executed using Lua's functions and MTA's Lua functions. So every C# method you call needs to be backed by a Lua function.
+This means that any C# code you write will need to be able to be executed using native Lua functions and MTA's Lua functions. So every C# method you call needs to be backed by a Lua function.
 
 # Project layout
 
