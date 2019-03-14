@@ -21,7 +21,7 @@ The code for these wrappers are included in the [Source](https://github.com/mta-
 The aforementioned [Source](https://github.com/mta-slipe/Slipe-Core/tree/master/Source) directory also contains two Resource projects. These are the client and server side parts of your actual resource. This is the place to implement your gamemode / script's logic. For the purposes of this repository those projects contain random bits of code to test the wrapper's functionality.
 
 ## .slipe
-In order to successfully compile the C# source code to Lua the compiler needs some additional configuration settings, all of these settings are stored in the `.slipe` file in the root directory of the project. Most of this file can be manipulated using the [Slipe CLI](https://github.com/mta-slipe/Slipe-CLI), by using the commands described in that repo's readme. The `.slipe` file is a json file, more information on the structure of that file can be found [here]()
+In order to successfully compile the C# source code to Lua the compiler needs some additional configuration settings, all of these settings are stored in the `.slipe` file in the root directory of the project. Most of this file can be manipulated using the [Slipe CLI](https://github.com/mta-slipe/Slipe-CLI), by using the commands described in that repo's readme. The `.slipe` file is a json file, more information on the structure of that file can be found [here](https://github.com/mta-slipe/Slipe-Core/wiki/.slipe-file)
 
 
 
